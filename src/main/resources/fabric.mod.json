@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autonucleo",
+  "version": "1.0.0",
+  "name": "Auto Núcleo Pesado",
+  "description": "Clica no núcleo pesado assim que ele aparece num menu.",
+  "environment": "client",
+  "entrypoints": { "client": ["pt.nucleo.AutoNucleo"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
